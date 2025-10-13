@@ -59,6 +59,11 @@
         versions:
           - 4.3.0
         global: 4.3.0
+      - name: protoc
+        repo: https://github.com/paxosglobal/asdf-protoc.git
+        versions:
+          - 32.1
+        global: 32.1
       - name: shellcheck
         repo: https://github.com/luizm/asdf-shellcheck.git
         versions:
