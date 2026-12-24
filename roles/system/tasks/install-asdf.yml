@@ -44,10 +44,10 @@
           - 1.24.12
           - 1.32.9
         global: 1.32.9
-      - name: lua
-        repo: https://github.com/Stratus3D/asdf-lua.git
-        versions:
-          - 5.4.7
+#      - name: lua
+#        repo: https://github.com/Stratus3D/asdf-lua.git
+#        versions:
+#          - 5.5.0
         global: 5.4.7
       - name: lua-language-server
         repo: https://github.com/bellini666/asdf-lua-language-server.git
